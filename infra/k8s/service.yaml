@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lucid-northcutt-484c279f76-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: lucid-northcutt-484c279f76
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
